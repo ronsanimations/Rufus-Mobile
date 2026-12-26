@@ -1,0 +1,1 @@
+-keep class com.rufusmobile.app.usb.NativeScsiClient { *; }
